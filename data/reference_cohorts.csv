@@ -1,0 +1,23 @@
+cohort,program,announce_year,orig_target_year,actual_or_current_year,status,slip_years,elapsed_years,slip_rate,external_shock,source
+conventional,Boeing 787,2004,2008.4,2011.7,completed,3.3,7.7,0.43,0,Seattle Times timeline
+conventional,Airbus A380,2000,2006.0,2007.8,completed,1.8,7.8,0.23,0,Simple Flying history
+conventional,Airbus A350 XWB,2006.9,2013.5,2015.0,completed,1.5,8.1,0.19,0,FlightGlobal
+conventional,Boeing 777X,2013,2020.0,2027.0,ongoing_censored,7.0,13.0,0.54,1,Airways Mag; post-MAX certification regime
+conventional,Airbus A320neo,2010.9,2015.8,2016.0,completed,0.2,5.1,0.04,0,Airbus
+conventional,Boeing 737 MAX 8,2011,2017.0,2017.4,completed,0.4,6.4,0.06,0,Boeing
+conventional,Boeing 737 MAX 7/10,2013,2020.0,2027.0,ongoing_censored,7.0,14.0,0.50,1,The Air Current; post-crash regime
+conventional,CSeries/A220,2008.5,2013.0,2016.5,completed,3.5,8.0,0.44,0,Bloomberg; Maclean's
+conventional,Embraer E190-E2,2013,2018.0,2018.3,completed,0.3,5.3,0.06,0,Embraer
+conventional,Yakovlev MC-21,2007,2016.5,2026.5,ongoing_censored,10.0,19.5,0.51,1,Aviation Week; sanctions
+conventional,COMAC C919,2008,2016.0,2023.0,completed,7.0,15.0,0.47,0,Wikipedia/COMAC
+conventional,Mitsubishi MRJ/SpaceJet,2008,2013.0,,cancelled,,15.0,,0,Leeham News; ~$9B spent
+evtol,Joby S4,2020,2024.0,2027.0,ongoing_censored,3.0,7.0,0.43,0,CNBC
+evtol,Archer Midnight,2021,2024.5,2026.0,ongoing_censored,1.5,5.0,0.30,0,CNBC/eIPP
+evtol,Vertical VX4,2020,2024.5,2029.0,ongoing_censored,4.5,6.0,0.75,0,FlightGlobal
+evtol,Lilium Jet,2020,2024.5,,cancelled,,4.5,,0,bankruptcy Nov 2024
+evtol,Volocopter VoloCity,2019,2024.0,,cancelled,,5.5,,0,bankruptcy Dec 2024
+evtol,Eviation Alice,2021,2027.0,,cancelled,,4.0,,0,paused indefinitely 2025
+evtol,Heart Aerospace ES-19/30,2019,2026.0,2031.0,ongoing_censored,5.0,7.0,0.71,0,FlightGlobal
+nuclear_foak,Vogtle 3&4,2012,2016.5,2023.5,completed,7.0,11.5,0.61,0,EIA
+nuclear_foak,Flamanville 3,2007,2012.0,2024.9,completed,12.9,17.9,0.72,0,France24
+nuclear_foak,Hinkley Point C,2016,2025.0,2030.0,ongoing_censored,5.0,14.0,0.36,0,NucNet; censored lower bound

@@ -1,0 +1,57 @@
+{
+  "n_programs": 53,
+  "n_with_targets": 39,
+  "discontinued_n": 18,
+  "r_obs": {
+    "ZEROe": 1.154,
+    "ZA600": 0.615,
+    "ZA2000": 0.727,
+    "Fokker Next Gen": 1.333,
+    "BYA-1": 0.571,
+    "Stralis B1900D": 0.727,
+    "Clean Aviation HPA": 1.667
+  },
+  "r_median": 0.73,
+  "perm_median_diff": 0.52,
+  "perm_p": 0.0091,
+  "perm_p_shock_included": 0.0061,
+  "conv_median": 0.21,
+  "conv_median_all": 0.43,
+  "evtol_median": 0.57,
+  "nuclear_median": 0.61,
+  "km_n": 46,
+  "km_events": 15,
+  "km_S5": 0.578,
+  "mc_eis_median": 2053.4,
+  "mc_eis_p10": 2046.0,
+  "mc_eis_p90": 2096.8,
+  "mc_nonconverge_pct": 6.6,
+  "sensitivity": {
+    "S1a_KM_S5_ambiguous_censored": 0.711,
+    "S1b_KM_S5_broad_event": 0.544,
+    "S1_base_KM_S5": 0.578,
+    "S2_KM_S5_aircraft_only": 0.55,
+    "S3_LOO_mc_median_range": [
+      2052.4,
+      2054.9
+    ],
+    "S3_LOO_detail": {
+      "ZEROe": 2052.6,
+      "ZA600": 2054.6,
+      "ZA2000": 2053.9,
+      "Fokker Next Gen": 2052.4,
+      "BYA-1": 2054.9,
+      "Stralis B1900D": 2053.9,
+      "Clean Aviation HPA": 2052.5
+    },
+    "S4_low_persistence_0.1-0.5_median": 2048.1,
+    "S4_low_persistence_0.1-0.5_nonconv_pct": 0.1,
+    "S4_high_persistence_0.5-1.0_median": 2062.5,
+    "S4_high_persistence_0.5-1.0_nonconv_pct": 21.6,
+    "S5_conventional_rates_median": 2046.9,
+    "S5_conventional_rates_p90": 2058.9,
+    "S6_perm_p_shock_included": 0.0061,
+    "S7_incl_demo_targets_median": 2048.6,
+    "S7_r_median_incl_demo": 0.61
+  }
+}

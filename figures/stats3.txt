@@ -1,0 +1,111 @@
+{
+  "fuel_state": {
+    "LH2_touching": {
+      "n": 39,
+      "adverse": 22,
+      "rate": 0.56
+    },
+    "GH2_only": {
+      "n": 11,
+      "adverse": 4,
+      "rate": 0.36
+    },
+    "fisher_p_adverse": 0.203
+  },
+  "descope_events": {
+    "n": 7,
+    "touching_LH2": 6
+  },
+  "propulsion_adverse": {
+    "combustion": {
+      "n": 23,
+      "adverse": 13,
+      "rate": 0.57
+    },
+    "fuel_cell": {
+      "n": 30,
+      "adverse": 14,
+      "rate": 0.47
+    },
+    "hybrid": {
+      "n": 1,
+      "adverse": 0,
+      "rate": 0.0
+    }
+  },
+  "scale_adverse": {
+    "MW": {
+      "n": 20,
+      "adverse": 10,
+      "rate": 0.5
+    },
+    "multiMW": {
+      "n": 14,
+      "adverse": 8,
+      "rate": 0.57
+    },
+    "subMW": {
+      "n": 11,
+      "adverse": 5,
+      "rate": 0.45
+    }
+  },
+  "funding_dead": {
+    "OEM": {
+      "n": 7,
+      "dead": 2,
+      "rate": 0.29
+    },
+    "VC": {
+      "n": 8,
+      "dead": 4,
+      "rate": 0.5
+    },
+    "mixed": {
+      "n": 6,
+      "dead": 2,
+      "rate": 0.33
+    },
+    "state": {
+      "n": 32,
+      "dead": 10,
+      "rate": 0.31
+    }
+  },
+  "fisher_p_vc_dead": 0.258,
+  "target_type": {
+    "product_promise": {
+      "n": 12,
+      "adverse": 8,
+      "rate": 0.67
+    },
+    "demo_promise": {
+      "n": 33,
+      "adverse": 18,
+      "rate": 0.55
+    },
+    "fisher_p": 0.353
+  },
+  "fisher_p_scale": 0.43,
+  "km_S5": 0.578,
+  "km_S5_ci": [
+    0.409,
+    0.748
+  ],
+  "loo_slip_mae_years": 2.21,
+  "loo_slip_maxerr_years": 4.23,
+  "hindcast_787": {
+    "f=0.2": 2009.8,
+    "f=0.5": 2010.0,
+    "f=0.8": 2010.2,
+    "f=1.0": 2010.4,
+    "actual": 2011.7
+  },
+  "hindcast_A380": {
+    "f=0.2": 2006.7,
+    "f=0.5": 2006.8,
+    "f=0.8": 2006.8,
+    "f=1.0": 2006.9,
+    "actual": 2007.8
+  }
+}

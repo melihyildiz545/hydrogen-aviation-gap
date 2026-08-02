@@ -1,0 +1,18 @@
+{
+  "km_n": 30,
+  "km_events": 12,
+  "km_S5": 0.498,
+  "mc_r_median": 0.8,
+  "mc_nonconverge_pct": 12.3,
+  "mc_eis_median": 2054.4,
+  "mc_eis_p10": 2046.3,
+  "mc_eis_p90": 2095.5,
+  "mc_after2060_pct_all": 41.6,
+  "n_programs": 35,
+  "n_with_targets": 27,
+  "targets_met": 0,
+  "slip_median": 4.0,
+  "slip_mean": 4.1,
+  "discontinued_n": 14,
+  "funds_tracked_musd": 2380.0
+}
