@@ -1,0 +1,283 @@
+{
+  "central_forfeited_Gt_2070": 1.62,
+  "central_eis2035_Gt": 2.52,
+  "central_eis2053_Gt": 0.9,
+  "range_forfeited_Gt": [
+    0.85,
+    7.28
+  ],
+  "abatement_before_2050_eis2053_Gt": 0.0,
+  "abatement_before_2050_eis2035_Gt": 0.72,
+  "grid": {
+    "cap6_h2060_r10_g0": {
+      "eis2035_Gt": 1.23,
+      "eis2053_Gt": 0.17,
+      "forfeited_Gt": 1.06
+    },
+    "cap6_h2060_r10_g2": {
+      "eis2035_Gt": 2.29,
+      "eis2053_Gt": 0.36,
+      "forfeited_Gt": 1.93
+    },
+    "cap6_h2060_r15_g0": {
+      "eis2035_Gt": 1.08,
+      "eis2053_Gt": 0.11,
+      "forfeited_Gt": 0.97
+    },
+    "cap6_h2060_r15_g2": {
+      "eis2035_Gt": 2.05,
+      "eis2053_Gt": 0.24,
+      "forfeited_Gt": 1.81
+    },
+    "cap6_h2060_r20_g0": {
+      "eis2035_Gt": 0.93,
+      "eis2053_Gt": 0.08,
+      "forfeited_Gt": 0.85
+    },
+    "cap6_h2060_r20_g2": {
+      "eis2035_Gt": 1.79,
+      "eis2053_Gt": 0.18,
+      "forfeited_Gt": 1.61
+    },
+    "cap6_h2070_r10_g0": {
+      "eis2035_Gt": 1.83,
+      "eis2053_Gt": 0.75,
+      "forfeited_Gt": 1.08
+    },
+    "cap6_h2070_r10_g2": {
+      "eis2035_Gt": 3.8,
+      "eis2053_Gt": 1.83,
+      "forfeited_Gt": 1.97
+    },
+    "cap6_h2070_r15_g0": {
+      "eis2035_Gt": 1.68,
+      "eis2053_Gt": 0.6,
+      "forfeited_Gt": 1.08
+    },
+    "cap6_h2070_r15_g2": {
+      "eis2035_Gt": 3.56,
+      "eis2053_Gt": 1.48,
+      "forfeited_Gt": 2.07
+    },
+    "cap6_h2070_r20_g0": {
+      "eis2035_Gt": 1.53,
+      "eis2053_Gt": 0.46,
+      "forfeited_Gt": 1.07
+    },
+    "cap6_h2070_r20_g2": {
+      "eis2035_Gt": 3.3,
+      "eis2053_Gt": 1.14,
+      "forfeited_Gt": 2.16
+    },
+    "cap6_h2080_r10_g0": {
+      "eis2035_Gt": 2.43,
+      "eis2053_Gt": 1.35,
+      "forfeited_Gt": 1.08
+    },
+    "cap6_h2080_r10_g2": {
+      "eis2035_Gt": 5.64,
+      "eis2053_Gt": 3.67,
+      "forfeited_Gt": 1.97
+    },
+    "cap6_h2080_r15_g0": {
+      "eis2035_Gt": 2.28,
+      "eis2053_Gt": 1.2,
+      "forfeited_Gt": 1.08
+    },
+    "cap6_h2080_r15_g2": {
+      "eis2035_Gt": 5.4,
+      "eis2053_Gt": 3.32,
+      "forfeited_Gt": 2.07
+    },
+    "cap6_h2080_r20_g0": {
+      "eis2035_Gt": 2.13,
+      "eis2053_Gt": 1.05,
+      "forfeited_Gt": 1.08
+    },
+    "cap6_h2080_r20_g2": {
+      "eis2035_Gt": 5.14,
+      "eis2053_Gt": 2.95,
+      "forfeited_Gt": 2.19
+    },
+    "cap9_h2060_r10_g0": {
+      "eis2035_Gt": 1.84,
+      "eis2053_Gt": 0.25,
+      "forfeited_Gt": 1.59
+    },
+    "cap9_h2060_r10_g2": {
+      "eis2035_Gt": 3.44,
+      "eis2053_Gt": 0.55,
+      "forfeited_Gt": 2.89
+    },
+    "cap9_h2060_r15_g0": {
+      "eis2035_Gt": 1.62,
+      "eis2053_Gt": 0.17,
+      "forfeited_Gt": 1.45
+    },
+    "cap9_h2060_r15_g2": {
+      "eis2035_Gt": 3.07,
+      "eis2053_Gt": 0.36,
+      "forfeited_Gt": 2.71
+    },
+    "cap9_h2060_r20_g0": {
+      "eis2035_Gt": 1.4,
+      "eis2053_Gt": 0.13,
+      "forfeited_Gt": 1.27
+    },
+    "cap9_h2060_r20_g2": {
+      "eis2035_Gt": 2.68,
+      "eis2053_Gt": 0.27,
+      "forfeited_Gt": 2.41
+    },
+    "cap9_h2070_r10_g0": {
+      "eis2035_Gt": 2.74,
+      "eis2053_Gt": 1.12,
+      "forfeited_Gt": 1.62
+    },
+    "cap9_h2070_r10_g2": {
+      "eis2035_Gt": 5.7,
+      "eis2053_Gt": 2.75,
+      "forfeited_Gt": 2.95
+    },
+    "cap9_h2070_r15_g0": {
+      "eis2035_Gt": 2.52,
+      "eis2053_Gt": 0.9,
+      "forfeited_Gt": 1.62
+    },
+    "cap9_h2070_r15_g2": {
+      "eis2035_Gt": 5.34,
+      "eis2053_Gt": 2.23,
+      "forfeited_Gt": 3.11
+    },
+    "cap9_h2070_r20_g0": {
+      "eis2035_Gt": 2.29,
+      "eis2053_Gt": 0.69,
+      "forfeited_Gt": 1.61
+    },
+    "cap9_h2070_r20_g2": {
+      "eis2035_Gt": 4.95,
+      "eis2053_Gt": 1.71,
+      "forfeited_Gt": 3.24
+    },
+    "cap9_h2080_r10_g0": {
+      "eis2035_Gt": 3.64,
+      "eis2053_Gt": 2.03,
+      "forfeited_Gt": 1.62
+    },
+    "cap9_h2080_r10_g2": {
+      "eis2035_Gt": 8.46,
+      "eis2053_Gt": 5.51,
+      "forfeited_Gt": 2.95
+    },
+    "cap9_h2080_r15_g0": {
+      "eis2035_Gt": 3.42,
+      "eis2053_Gt": 1.8,
+      "forfeited_Gt": 1.62
+    },
+    "cap9_h2080_r15_g2": {
+      "eis2035_Gt": 8.1,
+      "eis2053_Gt": 4.99,
+      "forfeited_Gt": 3.11
+    },
+    "cap9_h2080_r20_g0": {
+      "eis2035_Gt": 3.19,
+      "eis2053_Gt": 1.58,
+      "forfeited_Gt": 1.62
+    },
+    "cap9_h2080_r20_g2": {
+      "eis2035_Gt": 7.71,
+      "eis2053_Gt": 4.43,
+      "forfeited_Gt": 3.28
+    },
+    "cap20_h2060_r10_g0": {
+      "eis2035_Gt": 4.1,
+      "eis2053_Gt": 0.56,
+      "forfeited_Gt": 3.54
+    },
+    "cap20_h2060_r10_g2": {
+      "eis2035_Gt": 7.64,
+      "eis2053_Gt": 1.21,
+      "forfeited_Gt": 6.43
+    },
+    "cap20_h2060_r15_g0": {
+      "eis2035_Gt": 3.6,
+      "eis2053_Gt": 0.37,
+      "forfeited_Gt": 3.23
+    },
+    "cap20_h2060_r15_g2": {
+      "eis2035_Gt": 6.83,
+      "eis2053_Gt": 0.81,
+      "forfeited_Gt": 6.02
+    },
+    "cap20_h2060_r20_g0": {
+      "eis2035_Gt": 3.1,
+      "eis2053_Gt": 0.28,
+      "forfeited_Gt": 2.82
+    },
+    "cap20_h2060_r20_g2": {
+      "eis2035_Gt": 5.96,
+      "eis2053_Gt": 0.61,
+      "forfeited_Gt": 5.35
+    },
+    "cap20_h2070_r10_g0": {
+      "eis2035_Gt": 6.1,
+      "eis2053_Gt": 2.5,
+      "forfeited_Gt": 3.6
+    },
+    "cap20_h2070_r10_g2": {
+      "eis2035_Gt": 12.67,
+      "eis2053_Gt": 6.11,
+      "forfeited_Gt": 6.57
+    },
+    "cap20_h2070_r15_g0": {
+      "eis2035_Gt": 5.6,
+      "eis2053_Gt": 2.0,
+      "forfeited_Gt": 3.6
+    },
+    "cap20_h2070_r15_g2": {
+      "eis2035_Gt": 11.86,
+      "eis2053_Gt": 4.95,
+      "forfeited_Gt": 6.91
+    },
+    "cap20_h2070_r20_g0": {
+      "eis2035_Gt": 5.1,
+      "eis2053_Gt": 1.53,
+      "forfeited_Gt": 3.57
+    },
+    "cap20_h2070_r20_g2": {
+      "eis2035_Gt": 10.99,
+      "eis2053_Gt": 3.79,
+      "forfeited_Gt": 7.2
+    },
+    "cap20_h2080_r10_g0": {
+      "eis2035_Gt": 8.1,
+      "eis2053_Gt": 4.5,
+      "forfeited_Gt": 3.6
+    },
+    "cap20_h2080_r10_g2": {
+      "eis2035_Gt": 18.8,
+      "eis2053_Gt": 12.24,
+      "forfeited_Gt": 6.57
+    },
+    "cap20_h2080_r15_g0": {
+      "eis2035_Gt": 7.6,
+      "eis2053_Gt": 4.0,
+      "forfeited_Gt": 3.6
+    },
+    "cap20_h2080_r15_g2": {
+      "eis2035_Gt": 17.99,
+      "eis2053_Gt": 11.08,
+      "forfeited_Gt": 6.91
+    },
+    "cap20_h2080_r20_g0": {
+      "eis2035_Gt": 7.1,
+      "eis2053_Gt": 3.5,
+      "forfeited_Gt": 3.6
+    },
+    "cap20_h2080_r20_g2": {
+      "eis2035_Gt": 17.12,
+      "eis2053_Gt": 9.84,
+      "forfeited_Gt": 7.28
+    }
+  }
+}
