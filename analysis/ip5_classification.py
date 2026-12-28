@@ -139,15 +139,15 @@ ax.fill_between(step_x, step(lo), step(hi), color=BLUE, alpha=0.15, lw=0, zorder
 ax.plot(step_x, step(sv), color=BLUE, lw=2, zorder=3)
 cens = m[m.event == 0]
 ax.scatter(cens.time, [s_at(x) for x in cens.time], marker="|", s=40,
-           color=SEC, zorder=4, label="still active (censored)")
+           color=SEC, zorder=4, label="not discontinued (censored)")
 ax.set_ylim(0, 1.02); ax.set_xlim(0, 8.9)
 ax.set_xlabel("Years since programme announcement")
-ax.set_ylabel("Share of programmes still active")
+ax.set_ylabel("Share of programmes not discontinued")
 ax.set_title(f"Survival of hydrogen-aviation programmes\nannounced 2018–2025 (n = {len(m)}; 95% CI)",
              loc="left", fontsize=9, color=INK)
 five = s_at(5.0)
 ax.annotate(f"{five:.0%} survive 5 years\n(95% CI {stats['km_S5_ci'][0]:.0%}–{stats['km_S5_ci'][1]:.0%})",
-            xy=(5, five), xytext=(4.4, five + 0.24), fontsize=7, color=INK,
+            xy=(5, five), xytext=(4.4, 0.38), fontsize=7, color=INK,
             arrowprops=dict(arrowstyle="-", color=MUT, lw=0.8))
 ax.legend(frameon=False, fontsize=6.5, loc="lower left")
 fig.tight_layout()

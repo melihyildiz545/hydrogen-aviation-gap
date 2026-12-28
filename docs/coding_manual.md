@@ -54,9 +54,13 @@ An undertaking enters the dataset if all three hold:
 
 1. Programme documents and grant records (Clean Aviation Work Programmes, CORDIS, regulator publications)
 2. Corporate statements (press releases, investor communications)
-3. Trade press (FlightGlobal, Aviation Week, AIN, GreenAir News; Xinhua/SCMP for China) — used only to date corporate events
+3. Trade press (FlightGlobal, Aviation Week, AIN, GreenAir News; Xinhua/SCMP for China) — used mainly to date corporate events
 
-All discontinuation events are two-source verified. Chinese announcement dates carry ±1-year uncertainty flags; none enters the slip-rate projection pool.
+Sourcing depth differs between the twelve discontinuations. Six (Universal Hydrogen, APUS, Project Fresson, TROPHY, fLHYing Tank, Phantom Eye) are documented by at least two separate publications, FASTER-H2 by two documents of its funding body, and Tu-155 and Tu-156 by secondary historical accounts. Three stalled programmes (Sirius Jet, ZeroAvia Q400, Lingque-H) are inferred from the absence of reported activity.
+
+A verification pass in December 2026 recoded six records formerly counted as discontinued: Embraer Energia, D328 H2 demonstrator, HERA H2 use-case and RISE H2 element (now `delayed`); FlyZero and Hydrogen Capability Network (now `completed_no_followup`). No undertaking currently carries the codes `shelved`, `abandoned_concept`, `cancelled_element` or `superseded`; the definitions are kept for completeness.
+
+Chinese announcement dates carry ±1-year uncertainty flags; none enters the slip-rate projection pool.
 
 ## 5. Slip-rate metric
 
@@ -64,4 +68,4 @@ r = (current target − original target) / (mid-2026 − announcement year); for
 
 ## 6. Reference cohorts (`data/reference_cohorts.csv`)
 
-Conventional airliners (13, launches 2000–2013), eVTOL/electric aviation (7), first-of-a-kind nuclear (3), coded under the same metric from public timelines. `external_shock = 1` flags programmes whose slip is dominated by an identifiable exogenous event (post-MAX certification regime: 777X, MAX 7/10; sanctions: MC-21); these are excluded from the primary comparison and included in sensitivity variant S6.
+Conventional airliners (12, launches 2000–2013), eVTOL/electric aviation (7), first-of-a-kind nuclear (3), coded under the same metric from public timelines. `external_shock = 1` flags programmes whose slip is dominated by an identifiable exogenous event (post-MAX certification regime: 777X, MAX 7/10; sanctions: MC-21); these are excluded from the primary comparison and included in sensitivity variant S6.

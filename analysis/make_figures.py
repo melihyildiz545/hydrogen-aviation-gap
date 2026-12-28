@@ -36,7 +36,7 @@ stats = {}
 # ---- Fig 1: ambition vs implementation timeline ---------------------------
 DEAD = {"bankrupt", "terminated", "suspended", "abandoned_concept",
         "cancelled_element", "superseded", "stalled", "shelved"}
-t = df[df.orig_target_year.notna() & (df.category != "eu_project")].copy()
+t = df[df.orig_target_year.notna() & (df.category != "eu_project") & (df.announce_year >= 2018)].copy()
 t = t.sort_values("announce_year").reset_index(drop=True)
 
 fig, ax = plt.subplots(figsize=(7.09, 4.4))
@@ -62,7 +62,12 @@ for i, r in t.iterrows():
              "cancelled_element": "flight test cancelled", "superseded": "superseded",
              "stalled": "stalled, never flew", "shelved": "shelved",
              "pivoted": "pivoted (dual-fuel)", "delayed": "delayed",
-             "delayed_descoped": "delayed & de-scoped"}.get(r.status, r.status)
+             "delayed_descoped": "delayed & de-scoped",
+             "completed_no_followup": "study completed, no follow-on",
+             "completed_late": "completed late", "research_only": "research, outcome not reported",
+             "active": "active, target not yet due"}.get(r.status, r.status)
+    if r.program == "MTU Flying Fuel Cell":
+        label = "merged into ZEROe line"
     xtxt = max(x_end if pd.notna(x_end) else 0, r.orig_target_year,
                xx if xx else 0, 2026) + 1.1
     ax.text(xtxt, y, f"{r.program} — {label}", va="center", fontsize=7,

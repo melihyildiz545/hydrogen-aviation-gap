@@ -87,10 +87,10 @@ stats["nuclear_median"] = round(float(np.median(nuc)), 2)
 
 # ---- Fig 5: reference-class strip plot ------------------------------------
 groups = [
-    ("Conventional airliners\n(clean-sheet & derivative)", conv_clean, MUT, conv[conv.external_shock == 1].slip_rate.values, "1 cancelled (MRJ)"),
-    ("eVTOL / electric\naviation", evtol, AQUA, None, "3 bankrupt/paused"),
+    ("Conventional airliners\n(clean-sheet & derivative)", conv_clean, MUT, conv[conv.external_shock == 1].slip_rate.values, "1 of 12 cancelled"),
+    ("eVTOL / electric\naviation", evtol, AQUA, None, "3 of 7 bankrupt or paused"),
     ("First-of-a-kind\nnuclear", nuc, ORANGE, None, None),
-    ("Hydrogen aviation\n(this study)", r_vals, CRIT, None, "18 of 53 discontinued"),
+    ("Hydrogen aviation\n(this study)", r_vals, CRIT, None, f"{stats['discontinued_n']} of 53 discontinued"),
 ]
 fig, ax = plt.subplots(figsize=(4.72, 3.2))
 for i, (lab, vals, col, shock, note) in enumerate(groups):
@@ -224,6 +224,19 @@ sens["S1a_KM_S5_ambiguous_censored"] = round(float(s_b(5.0)), 3)
 _, _, _, s_c = km(modern, DEAD | {"completed_no_followup", "pivoted"})
 sens["S1b_KM_S5_broad_event"] = round(float(s_c(5.0)), 3)
 sens["S1_base_KM_S5"] = stats["km_S5"]
+
+# S1c contested codings counted as discontinued (six records recoded in Dec 2026)
+CONTESTED = ["Embraer Energia", "HERA H2 use-case", "Hydrogen Capability Network",
+             "FlyZero", "D328 H2 demonstrator", "RISE H2 element"]
+alt = modern.copy(); alt.loc[alt.program.isin(CONTESTED), "status"] = "stalled"
+ma, _, _, s_d = km(alt, DEAD)
+sens["S1c_KM_S5_contested_as_events"] = round(float(s_d(5.0)), 3)
+sens["S1c_events"] = int(ma.event.sum())
+# S1d zero-slip Conscious, and D328 with its 2027 date, added to the slip pool
+for lab, extra in {"conscious": [0.0], "D328_2027": [2/5.5], "both": [0.0, 2/5.5]}.items():
+    pool = np.concatenate([r_vals, extra]); e, cm = run_mc(pool)
+    sens[f"pool+{lab}"] = [round(float(np.median(pool)), 2), round(perm_test(pool.copy(), conv_clean.copy())[1], 4),
+        round(perm_test(pool.copy(), conv_all.copy())[1], 4), round(float(np.nanmedian(e[cm])), 1)]
 
 # S2 scope: aircraft programmes only
 air_only = modern[modern.category == "aircraft_program"]

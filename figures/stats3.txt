@@ -2,15 +2,15 @@
   "fuel_state": {
     "LH2_touching": {
       "n": 39,
-      "adverse": 22,
-      "rate": 0.56
+      "adverse": 17,
+      "rate": 0.44
     },
     "GH2_only": {
       "n": 11,
       "adverse": 4,
       "rate": 0.36
     },
-    "fisher_p_adverse": 0.203
+    "fisher_p_adverse": 0.471
   },
   "descope_events": {
     "n": 7,
@@ -19,13 +19,13 @@
   "propulsion_adverse": {
     "combustion": {
       "n": 23,
-      "adverse": 13,
-      "rate": 0.57
+      "adverse": 10,
+      "rate": 0.43
     },
     "fuel_cell": {
       "n": 30,
-      "adverse": 14,
-      "rate": 0.47
+      "adverse": 10,
+      "rate": 0.33
     },
     "hybrid": {
       "n": 1,
@@ -36,13 +36,13 @@
   "scale_adverse": {
     "MW": {
       "n": 20,
-      "adverse": 10,
-      "rate": 0.5
+      "adverse": 7,
+      "rate": 0.35
     },
     "multiMW": {
       "n": 14,
-      "adverse": 8,
-      "rate": 0.57
+      "adverse": 6,
+      "rate": 0.43
     },
     "subMW": {
       "n": 11,
@@ -53,8 +53,8 @@
   "funding_dead": {
     "OEM": {
       "n": 7,
-      "dead": 2,
-      "rate": 0.29
+      "dead": 0,
+      "rate": 0.0
     },
     "VC": {
       "n": 8,
@@ -63,34 +63,34 @@
     },
     "mixed": {
       "n": 6,
-      "dead": 2,
-      "rate": 0.33
+      "dead": 1,
+      "rate": 0.17
     },
     "state": {
       "n": 32,
-      "dead": 10,
-      "rate": 0.31
+      "dead": 7,
+      "rate": 0.22
     }
   },
-  "fisher_p_vc_dead": 0.258,
+  "fisher_p_vc_dead": 0.067,
   "target_type": {
     "product_promise": {
       "n": 12,
-      "adverse": 8,
-      "rate": 0.67
+      "adverse": 6,
+      "rate": 0.5
     },
     "demo_promise": {
       "n": 33,
-      "adverse": 18,
-      "rate": 0.55
+      "adverse": 15,
+      "rate": 0.45
     },
-    "fisher_p": 0.353
+    "fisher_p": 0.525
   },
-  "fisher_p_scale": 0.43,
-  "km_S5": 0.578,
+  "fisher_p_scale": 0.704,
+  "km_S5": 0.756,
   "km_S5_ci": [
-    0.409,
-    0.748
+    0.611,
+    0.901
   ],
   "loo_slip_mae_years": 2.21,
   "loo_slip_maxerr_years": 4.23,
